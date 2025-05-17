@@ -14,7 +14,7 @@
 
 ## Les mauvaises pratiques:
 
-## les bonnes pratiques:
+## Les bonnes pratiques:
 
 ## Conclusion:
 
