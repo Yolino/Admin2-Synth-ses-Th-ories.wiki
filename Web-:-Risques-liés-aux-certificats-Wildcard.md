@@ -77,9 +77,9 @@ L’accessibilité croissante de ces certificats, notamment via **Let's Encrypt*
 * L'ennemi de la disponibilité : Un certificat SSL expiré : https://www.keyfactor.com/fr/blog/the-enemy-of-uptime-an-expired-ssl-certificate/
 * Quelles sont les limitations des certificats Wildcard ou OmniDomaine ? : https://www.tbs-certificats.com/FAQ/fr/320.html
 
-## Utilisation de L'IA: 
+## Utilisation de L'IA
 
-J'ai utilisé l'IA chatgpt pour:
+J'ai utilisé l'IA chatgpt pour
 
 * Trouver de la documentation.
 * Corriger les fautes d'orthographes et de grammaires 
