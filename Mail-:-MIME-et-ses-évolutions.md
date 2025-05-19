@@ -2,13 +2,55 @@
 
 ## Introduction 
 
-## Histoires et principes de MIME
+MIME ou Multipurpose Internet Mail Extensions est un standard d'internet qui permet de pouvoir utiliser différents types de codages non-ASCII et de pouvoir utiliser des pièces jointes tel que les images, vidéos, sons, documents,...
 
-## Les principales composantes de MIME
+## Histoire de MIME
+
+Dans les années 80 le protocole SMTP pouvait seulement envoyer tu texte en format ASCII sur 7 bits. Le problème c'est que ducoup il y avait une incapacité à utiliser des caractère non-ASCII ainsi que d'envoyer des fichiers tels que des images ou des sons.
+
+Pour combler ce manque en 1992, la RFC 1341 introduit MIME tout en restant compatibles avec les infrastructures précedentes. 
+
+## Comment MIME fonctionne ?
+
+MIME fonctionne sur plusieurs principes:
+
+* Le MIME-Version qui représente la version de MIME utilisé:
+
+> Exemple : MIME-Version: 1.0
+
+* Le Content-Type qui représente la nature du contenu : 
+
+> Le champ Content-Type donne le type de média. Exemples: text/plain, image/jpeg, application/pdf,...
+
+* Le Content-Transfert-Encoding qui représente l'encodage utilisé : 
+
+> Le champ Content-Transfert-Encoding dicte comment le contenu est transformé afin d'être utilsé sur des systèmes ne supportant que l'ASCII. Exemples: 7bit pour indiquer que le message est déjà encoder en ASCII, base 64 pour les fichiers binaires,...
+
+* Le Content-ID qui représente un identifiant unique à une partie MIME:
+
+> Exemple : Content-ID: <image@exemple.com>
+
+* Le Content-Description qui représente une description du contenu du message:
+
+> Exemple : Content-Description: Image du logo
+
+* Le Content-Disposition qui représente les paramètres de la pièce jointe:
+
+> Exemple : Content-Disposition: attachment; filename="synthese_theorie_admin_2.pdf"
 
 ## Evolutions de MIME
 
+Mime a connu plusieurs évolutions au fur et à mesures des années voici les plus importantes:
+
+* Support international (RFC 2047)
+* Extensions de contenu (RFC 2046)
+* Sécurité : S/MIME
+* Intégration avec HTML et CSS 
+
 ## Désavantages de MIME
+
+
+
 
 ## Conclusion 
 
