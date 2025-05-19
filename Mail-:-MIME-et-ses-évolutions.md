@@ -125,3 +125,4 @@ J'ai utilisé l'IA chatgpt pour :
 * Trouver de la documentation.
 * Corriger les fautes d'orthographes et de grammaires 
 * Mettre mon texte en format Markdown
+* Trouver les références RFC.
