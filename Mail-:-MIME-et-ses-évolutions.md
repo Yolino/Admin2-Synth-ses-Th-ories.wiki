@@ -61,11 +61,25 @@ Mime a connu plusieurs évolutions au fur et à mesures des années voici les pl
 ## Désavantages de MIME
 
 * Complexité de l'interprétation
+
+
+
 * Sécurité
+
+
+
 * Accessibilité et compatibilité
 
 
+
+
 ## Conclusion 
+
+MIME a énormément apporté aux mails en les rendant compatibles avec les médias modernes.
+
+Cependant, MIME a atteint ses limites. Il continue à évoluer pour suivre les nouvelles technologies, mais il se heurte à plusieurs problèmes : des soucis de compatibilité entre clients mails, des failles de sécurité à cause des contenus actifs ou malveillants, et des difficultés d’accessibilité pour certains utilisateurs.
+
+Aujourd’hui, même si MIME reste essentiel, il devient de plus en plus difficile à adapter aux besoins modernes sans créer de complications. On arrive à un point où une remise à plat ou un nouveau standard pourrait être nécessaire.
 
 ## Bibliographie
 
@@ -78,3 +92,9 @@ Mime a connu plusieurs évolutions au fur et à mesures des années voici les pl
 
 
 ## Utilisation de L'IA
+
+J'ai utilisé l'IA chatgpt pour :
+ 
+* Trouver de la documentation.
+* Corriger les fautes d'orthographes et de grammaires 
+* Mettre mon texte en format Markdown
