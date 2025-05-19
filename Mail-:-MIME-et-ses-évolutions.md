@@ -38,39 +38,45 @@ MIME fonctionne sur plusieurs principes:
 
 > Exemple : Content-Disposition: attachment; filename="synthese_theorie_admin_2.pdf"
 
+### Multipart
+Un courriel multipart peut contenir plusieurs sections de types différents. Exemples : 
+* multipart/alternative : pour fournir une version texte et une version HTML du message
+* multipart/mixed : pour joindre plusieurs types de contenus (texte, pièces jointes)
+
+
 ## Evolutions de MIME
 
 Mime a connu plusieurs évolutions au fur et à mesures des années voici les plus importantes:
 
 * Support international (RFC 2047)
 
-
+Ajout l'encodage de caractères non-ASCII dans les en-têtes des mails.
 
 * Extensions de contenu (RFC 2046)
 
-
+Ajout des types de contenu (Content-Type) comme text/plain, text/html, image/jpeg, etc., permettant ainsi la transmission de différents formats de données dans les messages.
 
 * Sécurité : S/MIME
 
-
+Ajout du S/MIME(Secure/Multipurpose Internet Mail Extensions) qui va permettre de signer et chiffrer les mails. Ce qui garantis une meilleure authenticité, intégrité et confidentialité.
 
 * Intégration avec HTML et CSS 
 
-
+Ajout de l'intégration d'HTML et de CSS dans les mails. Cette ajout permet de pouvoir envoyer des mails avec une mise en forme plus moderne.
 
 ## Désavantages de MIME
 
 * Complexité de l'interprétation
 
-
+Les logiciels de messageries mails doivent impérativement être capablmes d'interprréter tous les types de MIME. Si ce n'est pas le cas, ça pourrait provoquer des problèmes de compatibilité.
 
 * Sécurité
 
-
+Les pièces jointes sont une source très importante de malware. Le standart MIME ne prévoit aucune sécurité/vérification pour palier à ce problème. 
 
 * Accessibilité et compatibilité
 
-
+L'envoi d'un message multipart ne garantit pas que le destinataire pourra accéder à la version la plus appropriée. De plus, certains clients ne gèrent pas correctement le HTML ou les CSS.
 
 
 ## Conclusion 
@@ -83,12 +89,12 @@ Aujourd’hui, même si MIME reste essentiel, il devient de plus en plus diffici
 
 ## Bibliographie
 
-* https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions
-* https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types/Common_types
-* https://www.altospam.com/actualites/le-standard-mime/
-* https://help.perforce.com/sourcepro/2022.1/HTML/index.html#page/SourcePro_Net/protocolsug-MIMEAdvanced.26.05.html
-* http://www.tcpipguide.com/free/t_MIMEContentTransferEncodingHeaderandEncodingMethod-2.htm
-* https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types
+* Multipurpose Internet Mail Extensions : https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions
+* Liste des types MIME communs : https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types/Common_types
+* Le standard MIME : https://www.altospam.com/actualites/le-standard-mime/
+* The Content-ID Header : https://help.perforce.com/sourcepro/2022.1/HTML/index.html#page/SourcePro_Net/protocolsug-MIMEAdvanced.26.05.html
+* MIME Content-Transfer-Encoding Header and Encoding Methods : http://www.tcpipguide.com/free/t_MIMEContentTransferEncodingHeaderandEncodingMethod-2.htm
+* Types MIME : https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types
 
 
 ## Utilisation de L'IA
