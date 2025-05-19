@@ -16,27 +16,27 @@ MIME fonctionne sur plusieurs principes:
 
 * Le MIME-Version qui représente la version de MIME utilisé:
 
-  > Exemple : MIME-Version: 1.0
+  Exemple : MIME-Version: 1.0
 
 * Le Content-Type qui représente la nature du contenu : 
 
-  > Le champ Content-Type donne le type de média. Exemples: text/plain, image/jpeg, application/pdf,...
+  Le champ Content-Type donne le type de média. Exemples: text/plain, image/jpeg, application/pdf,...
 
 * Le Content-Transfert-Encoding qui représente l'encodage utilisé : 
 
-  > Le champ Content-Transfert-Encoding dicte comment le contenu est transformé afin d'être utilsé sur des systèmes ne supportant que l'ASCII. Exemples: 7bit pour indiquer que le message est déjà encoder en ASCII, base 64 pour les fichiers binaires,...
+  Le champ Content-Transfert-Encoding dicte comment le contenu est transformé afin d'être utilsé sur des systèmes ne supportant que l'ASCII. Exemples: 7bit pour indiquer que le message est déjà encoder en ASCII, base 64 pour les fichiers binaires,...
 
 * Le Content-ID qui représente un identifiant unique à une partie MIME:
 
-  > Exemple : Content-ID: <image@exemple.com>
+  Exemple : Content-ID: <image@exemple.com>
 
 * Le Content-Description qui représente une description du contenu du message:
 
-  > Exemple : Content-Description: Image du logo
+  Exemple : Content-Description: Image du logo
 
 * Le Content-Disposition qui représente les paramètres de la pièce jointe:
 
-  > Exemple : Content-Disposition: attachment; filename="synthese_theorie_admin_2.pdf"
+  Exemple : Content-Disposition: attachment; filename="synthese_theorie_admin_2.pdf"
 
 ### Multipart
 
