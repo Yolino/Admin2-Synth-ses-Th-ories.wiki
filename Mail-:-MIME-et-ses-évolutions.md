@@ -43,17 +43,38 @@ MIME fonctionne sur plusieurs principes:
 Mime a connu plusieurs évolutions au fur et à mesures des années voici les plus importantes:
 
 * Support international (RFC 2047)
+
+
+
 * Extensions de contenu (RFC 2046)
+
+
+
 * Sécurité : S/MIME
+
+
+
 * Intégration avec HTML et CSS 
+
+
 
 ## Désavantages de MIME
 
-
+* Complexité de l'interprétation
+* Sécurité
+* Accessibilité et compatibilité
 
 
 ## Conclusion 
 
 ## Bibliographie
+
+* https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions
+* https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types/Common_types
+* https://www.altospam.com/actualites/le-standard-mime/
+* https://help.perforce.com/sourcepro/2022.1/HTML/index.html#page/SourcePro_Net/protocolsug-MIMEAdvanced.26.05.html
+* http://www.tcpipguide.com/free/t_MIMEContentTransferEncodingHeaderandEncodingMethod-2.htm
+* https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types
+
 
 ## Utilisation de L'IA
