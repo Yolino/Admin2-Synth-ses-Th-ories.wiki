@@ -77,10 +77,28 @@ L’accessibilité croissante de ces certificats, notamment via **Let's Encrypt*
 * L'ennemi de la disponibilité : Un certificat SSL expiré : https://www.keyfactor.com/fr/blog/the-enemy-of-uptime-an-expired-ssl-certificate/
 * Quelles sont les limitations des certificats Wildcard ou OmniDomaine ? : https://www.tbs-certificats.com/FAQ/fr/320.html
 
+
+## Références RFC
+
+Voici les principales RFC associées aux certificats TLS et aux certificats Wildcard :
+
+- [RFC 5280](https://datatracker.ietf.org/doc/html/rfc5280) — *Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile*  
+  → Spécifie le format des certificats X.509 utilisés dans TLS/SSL.
+
+- [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) — *The Transport Layer Security (TLS) Protocol Version 1.3*  
+  → Décrit la version actuelle de TLS, le protocole de sécurisation des échanges.
+
+- [RFC 6125](https://datatracker.ietf.org/doc/html/rfc6125) — *Representation and Verification of Domain-Based Application Service Identity within Internet Public Key Infrastructure Using X.509 (PKIX) Certificates in the Context of Transport Layer Security (TLS)*  
+  → Décrit la vérification de l'identité du serveur via les noms de domaine dans les certificats.
+
+- [RFC 6818](https://datatracker.ietf.org/doc/html/rfc6818) — *Updates to the Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile*  
+  → Mise à jour de la RFC 5280, avec des clarifications notamment sur les extensions.
+
 ## Utilisation de L'IA
 
 J'ai utilisé l'IA chatgpt pour
 
 * Trouver de la documentation.
-* Corriger les fautes d'orthographes et de grammaires 
-* Mettre mon texte en format Markdown
+* Corriger les fautes d'orthographes et de grammaires.
+* Mettre mon texte en format Markdown.
+* Trouver les références RFC.
