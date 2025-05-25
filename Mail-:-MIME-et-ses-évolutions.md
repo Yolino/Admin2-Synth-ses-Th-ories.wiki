@@ -143,8 +143,31 @@ Cependant, MIME a atteint ses limites. Il continue à évoluer pour suivre les n
 
 Aujourd’hui, même si MIME reste essentiel, il devient de plus en plus difficile à adapter aux besoins modernes sans créer de complications. On arrive à un point où une remise à plat ou un nouveau standard pourrait être nécessaire.
 
+## Bibliographie
 
+1. Contributeurs aux projets Wikimedia. Multipurpose internet mail extensions. Published 2 février 2025. Consulted 25 Mai  2025. https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions 
 
+2. Liste des types MIME communs - HTTP | MDN. MDN Web Docs. Published 1 janvier 1970. Consulted 25 Mai  2025. https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types/Common_types 
+
+3. Stephane. Le standard MIME. Altospam. Published janvier 14, 2016. Consulted 25 Mai  2025. . https://www.altospam.com/actualites/le-standard-mime/
+
+4. SourcePro. Consulted 25 Mai  2025. https://help.perforce.com/sourcepro/2022.1/HTML/index.html#page/SourcePro_Net/protocolsug-MIMEAdvanced.26.05.html 
+
+5. The TCP/IP Guide - MIME Content-Transfer-Encoding Header and Encoding Methods. Consulted 25 Mai  2025. http://www.tcpipguide.com/free/t_MIMEContentTransferEncodingHeaderandEncodingMethod-2.htm 
+
+6. Types MIME - HTTP | MDN. MDN Web Docs. Published 1 janvier 1970. Consulted 25 Mai  2025. https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/MIME_types 
+
+7. Wikipedia contributors. S/MIME. Wikipedia. Published 15 avril 2025. Consulted 25 Mai  2025. https://en.wikipedia.org/wiki/S/MIME 
+
+8. Qu’est-ce que S/MIME ? Cyber Management School. Published 2 janvier 2024. Consulted 25 Mai  2025. https://www.cyber-management-school.com/outils-logiciels-et-technologies/quest-ce-que-s-mime-et-comment-ca-fonctionne/ 
+
+9. What is MIME in Network Security ? - Logsign. Consulted 25 Mai  2025. https://www.logsign.com/blog/what-is-mime-in-network-security/ 
+
+10. Coalfire. MIME Sniffing in Browsers and the Security Implications. Published 18 mars 2025. Consulted 25 Mai  2025. https://coalfire.com/the-coalfire-blog/mime-sniffing-in-browsers-and-the-security 
+
+11. SSL Corp. What Is an X.509 Certificate ? - SSL.com. SSL.com. Published 24 février 2021. Consulted 25 Mai  2025. https://www.ssl.com/fr/faq/qu%27est-ce-qu%27un-certificat-x-509/ 
+
+12. RFC 8551 : Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Message Specification. IETF Datatracker. Consulted 25 Mai  2025. https://datatracker.ietf.org/doc/html/rfc8551
 
 ## Références RFC
 
