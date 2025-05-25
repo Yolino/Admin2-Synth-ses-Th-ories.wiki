@@ -78,6 +78,60 @@ Mime a connu plusieurs évolutions au fur et à mesures des années voici les pl
 
   L'envoi d'un message multipart ne garantit pas que le destinataire pourra accéder à la version la plus appropriée. De plus, certains clients ne gèrent pas correctement le HTML ou les CSS.
 
+# Partie orienté plus sur les aspects évolutifs et sécurité de MIME
+
+## S/MIME: 
+
+S/MIME (Secure/Multipurpose Internet Mail Extensions) est une extension du standard MIME qui a été ajouté afin de combler l'absence de mécanisme de sécurité.
+
+S/MIME se base sur quelques fonctionnalités principales:
+
+1. Chiffrement des messages
+
+* Le message est chiffré à l'aide de la clé publique du destinataire.
+* Seul le destinateur peut lire le message à l'aide de sa clé privée.
+* Ce chiffrement nous assure que si le message est intercepté, il est impossible de le déchiffrer sans la clé privée du destinataire.
+
+2.Signature numérique
+
+* L’expéditeur signe le message à l'aide de sa clé privée.
+* Le destinataire peut vérifier l'authenticité ainsi que l'intégrité de ce message à l'aide de la clé publique du destinataire.
+* Cette signature numérique va permettre de garantir l'auhenticité de l’expéditeur et l'intégrité du message.
+
+3. Certificats X.509
+
+* Chaque utilisateur doit posséder un certificat numérique délivré par une autorité de certification (CA).
+* Ces certificats servent à vérifier les identités et à établir la chaîne de confiance.
+
+## Problèmes de sécurité persistants avec MIME
+1. Propagation de malwares via pièces jointes
+* MIME permet d’envoyer des fichiers .docx, .exe, .js... potentiellement dangereux.
+* Pas de filtrage natif : repose sur les antivirus/antispam du client.
+
+2. HTML actif dans les mails
+* Les mails HTML peuvent contenir du JavaScript, des iframes, des liens de phishing.
+* Attaques possibles : XSS, tracking invisible, spoofing visuel.
+
+3. Complexité d’interprétation MIME
+* Certains clients mail n’interprètent pas MIME correctement.
+* Un message multipart mal construit peut afficher une version trompeuse (HTML malicieux au lieu du texte).
+
+4. Contournement de détection
+* Les malwares exploitent des structures MIME inhabituelles pour contourner les filtres.
+* Des attaques utilisent des types Content-Type déguisés pour faire exécuter un code non prévu.
+
+## Évolutions de S/MIME en cours et futures
+
+### S/MIME v4 
+C'est une nouvelle version en cours de noramlisation qui va:
+* Utilisation de CMS : S/MIME 4.0 repose sur la Cryptographic Message Syntax (CMS), définie dans le RFC 5652, pour encapsuler les données signées ou chiffrées.
+* Support de la compression : possibilité de compresser les données avant le chiffrement pour réduire la taille des messages.
+* Compatibilité étendue : S/MIME peut être utilisé non seulement pour les courriels, mais aussi avec d'autres protocoles transportant des données MIME, comme HTTP ou SIP.
+
+## Un future pour MIME ?
+
+MIME a essencielement été conçu pour palier une absence de compatibilité mais n'a pas été conçu pour la sécurité. Avec l'émergence de nouveaux besoins technologiques comme la confidentialité rendorcée, l'accessibilté , les conformité lié aux RGPD, on peut se demander si le standard MIME ne nécessiterait pas une réinvention partielle ou complète.
+
 ## Conclusion
 
 MIME a énormément apporté aux mails en les rendant compatibles avec les médias modernes.
