@@ -169,7 +169,40 @@ Aujourd’hui, même si MIME reste essentiel, il devient de plus en plus diffici
 
 12. RFC 8551 : Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Message Specification. IETF Datatracker. Consulted 25 Mai  2025. https://datatracker.ietf.org/doc/html/rfc8551
 
+## Références RFC
 
+- [RFC 1341 - MIME: Mechanisms for Specifying and Describing the Format of Internet Message Bodies (1992)](https://datatracker.ietf.org/doc/html/rfc1341)  
+  *Introduction de MIME. Première version décrivant les structures de contenu pour les mails.*
+
+- [RFC 2045 - MIME Part One: Format of Internet Message Bodies (1996)](https://datatracker.ietf.org/doc/html/rfc2045)  
+  *Décrit le format général des corps de messages MIME, y compris les en-têtes MIME.*
+
+- [RFC 2046 - MIME Part Two: Media Types (1996)](https://datatracker.ietf.org/doc/html/rfc2046)  
+  *Spécifie les types de contenu MIME comme text/plain, image/jpeg, etc.*
+
+- [RFC 2047 - MIME Part Three: Message Header Extensions for Non-ASCII Text (1996)](https://datatracker.ietf.org/doc/html/rfc2047)  
+  *Support des caractères non-ASCII dans les en-têtes des messages.*
+
+- [RFC 2048 - MIME Part Four: Registration Procedures (1996)](https://datatracker.ietf.org/doc/html/rfc2048)  
+  *Procédures d’enregistrement des types MIME.*
+
+- [RFC 2049 - MIME Part Five: Conformance Criteria and Examples (1996)](https://datatracker.ietf.org/doc/html/rfc2049)  
+  *Exemples d'utilisation de MIME et critères de conformité.*
+
+- **RFC 5322** – [Internet Message Format](https://datatracker.ietf.org/doc/html/rfc5322)  
+  Définit le format de base d’un message email (successeur de RFC 822).
+
+- **RFC 5751** – [S/MIME Version 3.2 Message Specification](https://datatracker.ietf.org/doc/html/rfc5751)  
+  Spécification des messages S/MIME v3.2.
+
+- **RFC 5652** – [Cryptographic Message Syntax (CMS)](https://datatracker.ietf.org/doc/html/rfc5652)  
+  Base de l'encapsulation cryptographique utilisée par S/MIME.
+
+- **RFC 8551** – [S/MIME Version 4.0 Message Specification](https://datatracker.ietf.org/doc/html/rfc8551)  
+  Dernière spécification en date de S/MIME (v4.0).
+
+- **RFC 5280** – [Internet X.509 Public Key Infrastructure Certificate and CRL Profile](https://datatracker.ietf.org/doc/html/rfc5280)  
+  Spécifie le format des certificats X.509 utilisés avec S/MIME.
 
 ## Utilisation de L'IA
 
