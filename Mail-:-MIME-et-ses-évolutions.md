@@ -92,7 +92,7 @@ S/MIME se base sur quelques fonctionnalités principales:
 * Seul le destinateur peut lire le message à l'aide de sa clé privée.
 * Ce chiffrement nous assure que si le message est intercepté, il est impossible de le déchiffrer sans la clé privée du destinataire.
 
-2.Signature numérique
+2. Signature numérique
 
 * L’expéditeur signe le message à l'aide de sa clé privée.
 * Le destinataire peut vérifier l'authenticité ainsi que l'intégrité de ce message à l'aide de la clé publique du destinataire.
@@ -131,6 +131,7 @@ C'est une nouvelle version en cours de noramlisation qui va:
 ## Un future pour MIME ?
 
 MIME a essencielement été conçu pour palier une absence de compatibilité mais n'a pas été conçu pour la sécurité. Avec l'émergence de nouveaux besoins technologiques comme la confidentialité rendorcée, l'accessibilté , les conformité lié aux RGPD, on peut se demander si le standard MIME ne nécessiterait pas une réinvention partielle ou complète.
+
 
 ## Conclusion
 
