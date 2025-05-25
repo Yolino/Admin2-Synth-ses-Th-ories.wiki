@@ -171,22 +171,22 @@ Aujourd’hui, même si MIME reste essentiel, il devient de plus en plus diffici
 
 ## Références RFC
 
-- [RFC 1341 - MIME: Mechanisms for Specifying and Describing the Format of Internet Message Bodies (1992)](https://datatracker.ietf.org/doc/html/rfc1341)  
+- **RFC 1341** - [MIME: Mechanisms for Specifying and Describing the Format of Internet Message Bodies (1992)](https://datatracker.ietf.org/doc/html/rfc1341)  
   *Introduction de MIME. Première version décrivant les structures de contenu pour les mails.*
 
-- [RFC 2045 - MIME Part One: Format of Internet Message Bodies (1996)](https://datatracker.ietf.org/doc/html/rfc2045)  
+- **RFC 2045** - [MIME Part One: Format of Internet Message Bodies (1996)](https://datatracker.ietf.org/doc/html/rfc2045)  
   *Décrit le format général des corps de messages MIME, y compris les en-têtes MIME.*
 
-- [RFC 2046 - MIME Part Two: Media Types (1996)](https://datatracker.ietf.org/doc/html/rfc2046)  
+- **RFC 2046** - [MIME Part Two: Media Types (1996)](https://datatracker.ietf.org/doc/html/rfc2046)  
   *Spécifie les types de contenu MIME comme text/plain, image/jpeg, etc.*
 
-- [RFC 2047 - MIME Part Three: Message Header Extensions for Non-ASCII Text (1996)](https://datatracker.ietf.org/doc/html/rfc2047)  
+- **RFC 2047** - [MIME Part Three: Message Header Extensions for Non-ASCII Text (1996)](https://datatracker.ietf.org/doc/html/rfc2047)  
   *Support des caractères non-ASCII dans les en-têtes des messages.*
 
-- [RFC 2048 - MIME Part Four: Registration Procedures (1996)](https://datatracker.ietf.org/doc/html/rfc2048)  
+- **RFC 2048** - [MIME Part Four: Registration Procedures (1996)](https://datatracker.ietf.org/doc/html/rfc2048)  
   *Procédures d’enregistrement des types MIME.*
 
-- [RFC 2049 - MIME Part Five: Conformance Criteria and Examples (1996)](https://datatracker.ietf.org/doc/html/rfc2049)  
+- **RFC 2049** - [MIME Part Five: Conformance Criteria and Examples (1996)](https://datatracker.ietf.org/doc/html/rfc2049)  
   *Exemples d'utilisation de MIME et critères de conformité.*
 
 - **RFC 5322** – [Internet Message Format](https://datatracker.ietf.org/doc/html/rfc5322)  
